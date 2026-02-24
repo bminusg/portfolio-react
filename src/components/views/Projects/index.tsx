@@ -348,7 +348,7 @@ export const ProjectsView = ({ isActive }: { isActive: boolean }) => {
 									<li key={skill.id}>
 										<Icon
 											name={skill.id}
-											fill="var(--color-primary)"
+											fill="hsl(var(--color-primary))"
 											size="var(--gap-250)"
 											title={skill.label}
 										/>
