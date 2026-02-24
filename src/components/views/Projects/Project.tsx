@@ -188,7 +188,7 @@ export const Project = ({
 											<i>
 												<CircleCheck
 													size="12"
-													color="var(--color-primary-500)"
+													color="hsl(var(--color-primary-500))"
 												/>
 											</i>
 											<span>{task.value}</span>
@@ -202,7 +202,10 @@ export const Project = ({
 									{item?.challenges.map((challange) => (
 										<li key={challange.id}>
 											<i>
-												<Swords size="12" color="var(--color-primary-500)" />
+												<Swords
+													size="12"
+													color="hsl(var(--color-primary-500))"
+												/>
 											</i>
 											<span>{challange.value}</span>
 										</li>

@@ -2,20 +2,20 @@
   overflow: hidden
 
   &--content
-    color: var(--color-primary-100)
+    color: hsl(var(--color-primary-100))
     text-align: center
 
     h1
       will-change: transform, filter, opacity
-      color: var(--color-primary-900)
+      color: hsl(var(--color-primary-900))
       mix-blend-mode: overlay
 
     p
       max-width: var(--gap-750)
+      font-size: clamp(var(--gap-200), 1vw, var(--gap-250))
 
     > *
       opacity: 0
-
 
   &.is--active
     .home--content
@@ -31,6 +31,3 @@
 
         &:nth-child(4)
           animation: fadeIn 1s cubic-bezier(0.25, 1, 0.5, 1) 1.8s forwards
-
-
-
