@@ -23,8 +23,16 @@ export const Header = ({ views }: { views: Record<string, View> }) => {
 					type="button"
 				>
 					<div className="header--icon header--logo-icon">
-						<Icon name="logo" size="24px" fill="var(--color-primary-600)" />
-						<Icon name="logo" size="24px" fill="var(--color-primary-300)" />
+						<Icon
+							name="logo"
+							size="24px"
+							fill="hsl(var(--color-primary-700))"
+						/>
+						<Icon
+							name="logo"
+							size="24px"
+							fill="hsl(var(--color-primary-400))"
+						/>
 					</div>
 				</button>
 
@@ -36,10 +44,10 @@ export const Header = ({ views }: { views: Record<string, View> }) => {
 					>
 						<div className="header--icon header--nav-icon">
 							<i className="icon flex">
-								<BrainCircuit size="16" color="var(--color-primary-600)" />
+								<BrainCircuit size="16" color="hsl(var(--color-primary-700))" />
 							</i>
 							<i className="icon flex">
-								<BrainCircuit size="16" color="var(--color-primary-300)" />
+								<BrainCircuit size="16" color="hsl(var(--color-primary-400))" />
 							</i>
 						</div>
 						<span>Skillset</span>
@@ -51,10 +59,16 @@ export const Header = ({ views }: { views: Record<string, View> }) => {
 					>
 						<div className="header--icon header--nav-icon">
 							<i className="icon flex">
-								<BriefcaseBusiness size="16" color="var(--color-primary-600)" />
+								<BriefcaseBusiness
+									size="16"
+									color="hsl(var(--color-primary-700))"
+								/>
 							</i>
 							<i className="icon flex">
-								<BriefcaseBusiness size="16" color="var(--color-primary-300)" />
+								<BriefcaseBusiness
+									size="16"
+									color="hsl(var(--color-primary-400))"
+								/>
 							</i>
 						</div>
 						<span>Projects</span>
@@ -66,10 +80,10 @@ export const Header = ({ views }: { views: Record<string, View> }) => {
 					>
 						<div className="header--icon header--nav-icon">
 							<i className="icon flex">
-								<Contact size="16" color="var(--color-primary-600)" />
+								<Contact size="16" color="hsl(var(--color-primary-700))" />
 							</i>
 							<i className="icon flex">
-								<Contact size="16" color="var(--color-primary-300)" />
+								<Contact size="16" color="hsl(var(--color-primary-400))" />
 							</i>
 						</div>
 						<span>Contact</span>
